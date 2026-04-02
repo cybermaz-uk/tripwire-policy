@@ -1,0 +1,21 @@
+##############################################################################
+# Tripwire Policy File
+# Author: Mazlum ERGUZ
+##############################################################################
+
+(
+  rulename = "System Binaries",
+  severity = 100
+)
+{
+  /bin        -> $(ReadOnly);
+  /usr/bin    -> $(ReadOnly);
+}
+
+(
+  rulename = "Configuration Files",
+  severity = 90
+)
+{
+  /etc        -> $(Dynamic);
+}
